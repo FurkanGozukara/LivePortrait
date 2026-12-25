@@ -1,3 +1,95 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# LivePortrait App: Animate a Photo With Your Own Expressions
+
+**LivePortrait for humans and animals with one-click SECourses installers for Windows, RunPod, Massed Compute and Kaggle, working on GPUs up to the RTX 5090.**
+
+<a href="https://www.patreon.com/posts/119254105"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="LivePortrait Human &amp; Animal 1-Click Installers for Windows &amp; Cloud"></a>
+<a href="https://furkangozukara.com/apps/liveportrait-human-animal-1-click-installers-for-windows-cloud/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=FPtpNrmuwXk"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[LivePortrait Human & Animal 1-Click Installers for Windows & Cloud](https://www.patreon.com/posts/119254105)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait)
+
+LivePortrait brings a still portrait to life. It copies the head movement, eyes and mouth of a driving video to your photo, and it can also change the expressions in an existing video. The model and research come from the KlingAI team, whose README follows below.
+
+This is the copy that the SECourses installers use. We added our own apps for people (`app_secourses.py`) and animals (`app_animals_secourses.py`), raised the maximum output size to 1920 x 1080 and keep the libraries working on new graphics cards.
+
+## What you get
+
+- Photo to video, video to video and image driven modes for people
+- Animals mode with the version 1.1 model
+- Up to 1920 x 1080 output instead of 1280 x 720, with visibly better quality in our comparison
+- Automatic download of all models
+- Prebuilt libraries for the animals model, so Windows users do not have to compile them
+- A notebook for a free Kaggle account
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=FPtpNrmuwXk"><img src="https://img.youtube.com/vi/FPtpNrmuwXk/maxresdefault.jpg" width="100%" alt="Animate Static Photos into Talking Videos with LivePortrait AI Compose Perfect Expressions Fast"></a><br><a href="https://www.youtube.com/watch?v=FPtpNrmuwXk"><b>Animate Static Photos into Talking Videos with LivePortrait AI Compose Perfect Expressions Fast</b></a><br><a href="https://furkangozukara.com/videos/animate-static-photos-into-talking-videos-with-liveportrait-ai/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=wG7oPp01COg"><img src="https://img.youtube.com/vi/wG7oPp01COg/maxresdefault.jpg" width="100%" alt="No GPU? Make a Photo Copy Your Facial Expressions on a Free Kaggle GPU: LivePortrait (2024)"></a><br><a href="https://www.youtube.com/watch?v=wG7oPp01COg"><b>No GPU? Make a Photo Copy Your Facial Expressions on a Free Kaggle GPU: LivePortrait (2024)</b></a><br><a href="https://furkangozukara.com/videos/no-gpu-make-a-photo-copy-your-facial-expressions-on-a-free-kaggle-gpu/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=Aj4Y42DmKZE"><img src="https://img.youtube.com/vi/Aj4Y42DmKZE/maxresdefault.jpg" width="100%" alt="AI Re-Animates a Movie Scene to a Song: LivePortrait V4 Video to Video Demo (2024)"></a><br><a href="https://www.youtube.com/watch?v=Aj4Y42DmKZE"><b>AI Re-Animates a Movie Scene to a Song: LivePortrait V4 Video to Video Demo (2024)</b></a><br><a href="https://furkangozukara.com/videos/ai-re-animates-a-movie-scene-to-a-song-liveportrait-v4-video-to-video/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [LivePortrait Human & Animal 1-Click Installers for Windows & Cloud](https://furkangozukara.com/apps/liveportrait-human-animal-1-click-installers-for-windows-cloud/): LivePortrait human and animal versions in an improved Gradio app; V22 (May 2026) fixes the installers and runs on all GPUs including RTX 5090.
+- [LivePortrait Tutorial: Static Image to Video and Video to Video](https://furkangozukara.com/apps/liveportrait-tutorial-static-image-to-video-and-video-to-video/): LivePortrait is a state of the art AI model that turns a static photo and a driving video into a talking animation in seconds, with video to video support.
+- [AI Lip Sync & Talking Avatar Tutorials: Turn a Photo Into a Talking Video](https://furkangozukara.com/playlists/ai-lip-sync-talking-avatar-tutorials-turn-a-photo-into-a-talking-video/): Make a photo talk or sing from an audio clip, dub videos with matching lip movement and build talking AI avatars on your own PC or a cloud GPU.
+- [LongCat Avatar Tutorial: Turn Your Photo and Voice Into a Talking Video](https://furkangozukara.com/apps/longcat-avatar-tutorial-turn-your-photo-and-voice-into-a-talking-video/): LongCat Avatar 1.6 turns one photo and one audio file into a lip-synced talking video on your own GPU; our 3-step preset runs 2.9x faster than 8 steps.
+- [Face Swap, Deepfake and Talking Avatar Apps](https://furkangozukara.com/topics/face-swap/): FaceFusion, VisoMaster, Rope, Roop Unleashed, Deep Live Cam, LivePortrait, FantasyTalking and other face and portrait apps with 1-click installers.
+
+## 🧩 Related SECourses apps and posts
+
+- **[FantasyTalking App: 1-Click Realistic Talking Portrait Generation](https://www.patreon.com/posts/127855145)**: FantasyTalking SECourses app turns a portrait and an audio clip into a realistic talking video, with VRAM presets, batch processing and multi-line prompts. ([guide](https://furkangozukara.com/apps/fantasytalking-app-1-click-realistic-talking-portrait-generation/))
+- **[V-Express Talking Avatar App: 1-Click Image to Animation Installers](https://www.patreon.com/posts/105251204)**: Tencent AI Lab V-Express animates a still portrait into a talking video from audio; after VRAM optimizations 8 GB GPUs can make 20-second videos or longer. ([guide](https://furkangozukara.com/apps/v-express-talking-avatar-app-1-click-image-to-animation-installers/))
+- **[FaceFusion 3.5 1-Click Installers: DeepFake App for Windows & Cloud](https://www.patreon.com/posts/103765029)**: FaceFusion 3.5.2 deepfake and face swap app with 1-click installers that now use uv, so installs run up to 100x faster on RunPod and faster on Windows. ([guide](https://furkangozukara.com/apps/facefusion-3-5-1-click-installers-deepfake-app-for-windows-cloud/))
+
+## ❓ Questions and answers
+
+**Where do I download the LivePortrait 1-click installer?**
+
+The latest zip for Windows, RunPod, Massed Compute and Kaggle is attached to the [LivePortrait post on Patreon](https://www.patreon.com/posts/119254105), with demo material.
+
+**How much VRAM does LivePortrait need?**
+
+Very little. In our [Windows tutorial](https://www.youtube.com/watch?v=FPtpNrmuwXk) a 73 second driving video used less than 4 GB and took about 4 minutes on an RTX 3090.
+
+**Can I use LivePortrait without a GPU?**
+
+Yes, in the cloud. The [cloud tutorial](https://www.youtube.com/watch?v=wG7oPp01COg) shows Massed Compute, RunPod and a free Kaggle account.
+
+**Can LivePortrait animate cats and dogs?**
+
+Yes. Start the animals app from the installer. It uses a separate model made for animals.
+
+**Can LivePortrait make a photo talk from an audio file?**
+
+No, it needs a driving video or image. For audio use [V-Express](https://www.patreon.com/posts/105251204) or [FantasyTalking](https://www.patreon.com/posts/127855145).
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <h1 align="center">LivePortrait: Efficient Portrait Animation with Stitching and Retargeting Control</h1>
 
 <div align='center'>
